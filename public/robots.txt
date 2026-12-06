@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ajithchitta.github.io/Ajith_Portfolio/sitemap.xml
